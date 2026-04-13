@@ -25,3 +25,24 @@
   list-style-type: none;
   padding-left: 0;
 }
+.input-container {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+.input {
+  flex-grow: 1;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.add-btn {
+  margin-left: 8px;
+  background-color: #ff8542;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
