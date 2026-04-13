@@ -1,0 +1,27 @@
+/* Write your CSS here */
+.bg-container {
+  min-height: 100vh;
+  background-color: #ffc2a0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  width: 90%;
+  max-width: 500px;
+}
+
+.heading {
+  color: #ff8542;
+  font-family: 'Roboto';
+  text-align: center;
+}
+
+.todos-list {
+  list-style-type: none;
+  padding-left: 0;
+}
